@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-tool-landing-godly-site-f478f4.vercel.app/sitemap.xml
